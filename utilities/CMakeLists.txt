@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT OR LicenseRef-CISST
+
 project (sawOpenIGTLinkUtilities)
 
 cmake_minimum_required (VERSION 3.16)
@@ -27,6 +29,8 @@ if (OpenIGTLink_FOUND)
            RUNTIME DESTINATION bin
            LIBRARY DESTINATION lib
            ARCHIVE DESTINATION lib)
+  install (FILES LICENSE-OpenIGTLink
+           DESTINATION share/saw_open_igt_link_utilities)
 
 else ()
   message ("Information: code in ${CMAKE_CURRENT_SOURCE_DIR} will not be compiled, it requires OpenIGTLink 3")

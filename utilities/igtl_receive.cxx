@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: BSD-3-Clause
+
 /*=========================================================================
 
   Program:   OpenIGTLink -- Example for Data Receiving Client Program

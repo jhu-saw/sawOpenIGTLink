@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: BSD-3-Clause
+
 /*=========================================================================
 
   Program:   OpenIGTLink -- Example for Sensor Message Client Program

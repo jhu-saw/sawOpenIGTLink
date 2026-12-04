@@ -3,8 +3,17 @@ This library contains two SAW components that make it easier to send and receive
 
 Note: the logic of sawOpenIGTLink is similar to `mtsROSBridge` and `mts_ros_crtk_bridge` (see https://github.com/jhu-cisst/cisst-ros),
 
+# License
+
+You may use the SAW-authored code under either the [MIT License](LICENSE) or the
+[CISST Software License Agreement](LICENSE-CISST), at your option.
+`LicenseRef-CISST` in source headers refers to `LICENSE-CISST`.
+
+The three C++ tools in `utilities/` are adapted from the [OpenIGTLink examples](https://github.com/openigtlink/OpenIGTLink/tree/master/Examples).
+They retain the Insight Software Consortium notice and use
+[BSD-3-Clause](utilities/LICENSE-OpenIGTLink).
+
 # Links
- * License: http://github.com/jhu-cisst/cisst/blob/master/license.txt
  * JHU-LCSR software: http://jhu-lcsr.github.io/software/
 
 # Dependencies

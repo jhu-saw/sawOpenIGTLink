@@ -5,7 +5,9 @@
     OpenIGTLink utilities
   </description>
   <maintainer email="anton.deguet@jhu.edu">Anton Deguet</maintainer>
-  <license>cisst</license>
+  <license>MIT</license>
+  <license>LicenseRef-CISST</license>
+  <license>BSD-3-Clause</license>
   <url>https://github.com/jhu-cisst/sawOpenIGTLink</url>
 
   <export>
